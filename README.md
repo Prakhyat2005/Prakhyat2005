@@ -118,6 +118,9 @@ Currently focused on becoming a stronger **security-minded software engineer** w
   <a href="https://www.linkedin.com/in/prakhyat-goel/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
+  <a href="https://www.instagram.com/prakhyat_5">
+  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+</a>
 </p>
 
 ---
